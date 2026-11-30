@@ -1,6 +1,6 @@
 # Fake News Detection System using Machine Learning & NLP
 
-A machine learning system that classifies news articles as **Real** or **Fake** using TF-IDF features and four classifiers. The best model, Linear SVM, reaches **99% accuracy** on the test set.
+A machine learning system that classifies news articles as **Real** or **Fake** using TF-IDF features and four classifiers. The best model, Linear SVM, reaches **99% accuracy** on the test set
 
 ## Objective
 
